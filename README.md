@@ -38,3 +38,5 @@ My responsibilities included:
 This project strengthened my skills in requirements engineering,
 application planning, security awareness, technical documentation
 and collaborative software development.
+
+
