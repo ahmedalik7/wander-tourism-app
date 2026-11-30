@@ -18,3 +18,23 @@ Academic prototype only; not production-ready. The original PHP code has SQL inj
 
 ## Credits
 Developed as a university group project. Individual contributions should be documented before public release.
+
+## My Contribution
+
+As the originator of the Wander application concept, I contributed
+to the project's planning, design direction and technical development
+requirements.
+
+My responsibilities included:
+
+- Conceptualising the tourism application and its purpose.
+- Defining functional and non-functional requirements.
+- Establishing the project scope and core functionalities.
+- Contributing to application design and user experience planning.
+- Addressing application security and data privacy considerations.
+- Preparing technical documentation and project reports.
+- Contributing to the group project presentation.
+
+This project strengthened my skills in requirements engineering,
+application planning, security awareness, technical documentation
+and collaborative software development.
